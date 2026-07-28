@@ -50,7 +50,7 @@ docs/
 ## Quick start
 
 ```bash
-git clone https://github.com/elikem2021/n8n-self-hosted-toolkit
+git clone https://github.com/avalux-io/n8n-self-hosted-toolkit
 cd n8n-self-hosted-toolkit
 cp .env.example .env             # set N8N_HOST, encryption key, S3 backup creds
 docker compose -f docker/docker-compose.yml up -d
@@ -86,7 +86,7 @@ See `docs/hardening.md` for the full checklist.
 These are the ones we use most. Import any of them via n8n's UI → workflows → import from file:
 
 ### `shopify-to-qbo-orders.json`
-Listens to Shopify `orders/paid` webhook, transforms into QBO Sales Receipt, posts via QBO API. Companion piece to the [shopify-quickbooks-sync](https://github.com/elikem2021/shopify-quickbooks-sync) repo if you want full middleware.
+Listens to Shopify `orders/paid` webhook, transforms into QBO Sales Receipt, posts via QBO API. Companion piece to the [shopify-quickbooks-sync](https://github.com/avalux-io/shopify-quickbooks-sync) repo if you want full middleware.
 
 ### `google-reviews-to-slack.json`
 Polls Google Business Profile API for new reviews across N locations. Posts every new review to a Slack channel with sentiment classification. Replies in Slack post back to Google as the business response.
@@ -101,7 +101,7 @@ Inbound webhook from cold-email replies / form submits. Looks up postal code →
 Listens to ServiceTitan dispatch events. When a tech is 30 min out, auto-texts the customer with the tech's name, photo, and live ETA link.
 
 ### `freight-broker-eta.json`
-Companion to [freight-eta-toolkit](https://github.com/elikem2021/freight-eta-toolkit). Cron polls Geotab/Samsara every 90s, geofences pickup/drop, fires SMS to receiver when truck is 1hr out.
+Companion to [freight-eta-toolkit](https://github.com/avalux-io/freight-eta-toolkit). Cron polls Geotab/Samsara every 90s, geofences pickup/drop, fires SMS to receiver when truck is 1hr out.
 
 ### `cold-email-reply-router.json`
 Inbound reply parser for cold-email campaigns. Classifies into positive / objection / unsubscribe / out-of-office. Routes to CRM, alerts you on positives, suppresses unsubscribes for next send.
@@ -116,8 +116,8 @@ If you want this deployed and operated for your business, see [avalux.io](https:
 
 ## Avalux's other open source projects
 
-- [freight-eta-toolkit](https://github.com/elikem2021/freight-eta-toolkit) — Open-source freight broker visibility on Geotab, Samsara, and Motive APIs
-- [shopify-quickbooks-sync](https://github.com/elikem2021/shopify-quickbooks-sync) — Shopify ↔ QuickBooks Online order, inventory, and refund sync middleware
+- [freight-eta-toolkit](https://github.com/avalux-io/freight-eta-toolkit) — Open-source freight broker visibility on Geotab, Samsara, and Motive APIs
+- [shopify-quickbooks-sync](https://github.com/avalux-io/shopify-quickbooks-sync) — Shopify ↔ QuickBooks Online order, inventory, and refund sync middleware
 
 ## License
 
