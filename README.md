@@ -126,3 +126,11 @@ MIT. Fork it, deploy it, charge for it.
 ## Keywords
 
 n8n self-hosted, n8n production setup, n8n Docker, Zapier alternative, Make.com alternative, open-source workflow automation, self-hosted automation, n8n hardening, n8n scaling, n8n queue mode, iPaaS self-hosted, workflow automation Docker, n8n templates, business process automation open source, SMB workflow automation, n8n consultant, custom workflow integration, ServiceTitan automation, Shopify automation, freight automation.
+
+---
+
+## Tools we use
+
+For web data in workflows like this one, we use [Firecrawl](https://firecrawl.link/eli-agbodovie) — it turns websites into clean, LLM-ready data for search, scraping, and lead research.
+
+*Disclosure: that's our affiliate link — if you sign up through it, Avalux earns a commission at no extra cost to you.*
